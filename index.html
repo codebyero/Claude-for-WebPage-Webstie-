@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nimbus: fast, secure virtual cloud storage for your websites. Pick a plan and get started in minutes.">
+    <title>Nimbus – Cloud storage for websites</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&family=Space+Mono:wght@400&family=Unbounded:wght@400&display=swap" rel="stylesheet">
+    <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}</script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a class="wordmark" href="#home-section-id">Nimbus</a>
+        <nav aria-label="Main">
+            <ul class="nav-list">
+                <li><a href="#features-section-id">Features</a></li>
+                <li><a href="#plan-section-id">Plans</a></li>
+                <li><a href="#faq-section-id">FAQ</a></li>
+                <li><a href="#order-section-id">Order</a></li>
+            </ul>
+        </nav>
+        <button class="btn-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to light mode">Light</button>
+    </header>
+
+    <main>
+        <section class="hero" id="home-section-id">
+            <p class="caption">Virtual cloud storage for websites</p>
+            <h1 class="display">Nimbus</h1>
+            <p class="lead">Store, protect and deliver your website files from one fast, secure cloud. Live in minutes, scale when you grow.</p>
+            <div class="hero-actions">
+                <a class="btn" href="#plan-section-id">View plans</a>
+                <a class="btn btn-ghost" href="#features-section-id">Why Nimbus</a>
+            </div>
+        </section>
+
+        <section class="section" id="features-section-id" aria-labelledby="features-title">
+            <h2 class="section-title" id="features-title">Why Nimbus</h2>
+            <div class="offer-grid">
+                <article><h3>Global CDN</h3><p>Files are served from edge locations close to your visitors, so pages and media load fast everywhere.</p></article>
+                <article><h3>99.99% uptime</h3><p>Replicated across multiple data centers, so your assets stay online even when hardware fails.</p></article>
+                <article><h3>Automatic backups</h3><p>Versioned snapshots let you restore any file or folder to an earlier state in a few clicks.</p></article>
+                <article><h3>Secure by default</h3><p>Free SSL, encryption at rest and in transit, and access keys you can rotate at any time.</p></article>
+            </div>
+        </section>
+
+        <section class="section" id="plan-section-id" aria-labelledby="plans-title">
+            <h2 class="section-title" id="plans-title">Choose your plan</h2>
+            <p class="lead">Simple pricing. Upgrade, downgrade or cancel at any time.</p>
+            <div class="billing" role="group" aria-label="Billing period">
+                <button class="btn-toggle" type="button" data-billing="monthly" aria-pressed="true">Monthly</button>
+                <button class="btn-toggle" type="button" data-billing="yearly" aria-pressed="false">Yearly · 2 months free</button>
+            </div>
+            <div class="plans">
+                <article class="plan">
+                    <h3 class="plan-name">Starter</h3>
+                    <ul class="plan-features">
+                        <li><span class="num">10 GB</span> Storage</li>
+                        <li><span class="num">1</span> Websites</li>
+                        <li><span class="num">1 TB</span> Bandwidth</li>
+                        <li><span class="num">Weekly</span> Backups</li>
+                        <li><span class="num">Email</span> Support</li>
+                    </ul>
+                    <p class="price" data-m="5" data-y="50">$5</p><p class="caption period">per month</p>
+                    <a class="btn" href="#order-section-id" data-plan="Starter">Get started</a>
+                </article>
+                <article class="plan plan-featured">
+                    <h3 class="plan-name">Pro · Most popular</h3>
+                    <ul class="plan-features">
+                        <li><span class="num">100 GB</span> Storage</li>
+                        <li><span class="num">10</span> Websites</li>
+                        <li><span class="num">10 TB</span> Bandwidth</li>
+                        <li><span class="num">Daily</span> Backups</li>
+                        <li><span class="num">Priority</span> Support</li>
+                    </ul>
+                    <p class="price" data-m="15" data-y="150">$15</p><p class="caption period">per month</p>
+                    <a class="btn" href="#order-section-id" data-plan="Pro">Get started</a>
+                </article>
+                <article class="plan">
+                    <h3 class="plan-name">Business</h3>
+                    <ul class="plan-features">
+                        <li><span class="num">1 TB</span> Storage</li>
+                        <li><span class="num">Unlimited</span> Websites</li>
+                        <li><span class="num">Unlimited</span> Bandwidth</li>
+                        <li><span class="num">Hourly</span> Backups</li>
+                        <li><span class="num">24/7 phone &amp; chat</span> Support</li>
+                    </ul>
+                    <p class="price" data-m="40" data-y="400">$40</p><p class="caption period">per month</p>
+                    <a class="btn" href="#order-section-id" data-plan="Business">Get started</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="faq-section-id" aria-labelledby="faq-title">
+            <h2 class="section-title" id="faq-title">Questions</h2>
+            <div class="faq">
+                <details><summary>Can I upgrade or downgrade later?</summary><p>Yes. Change your plan at any time and the difference is applied to your next invoice.</p></details>
+                <details><summary>Which website platforms work with Nimbus?</summary><p>Any site that can use S3-compatible storage or SFTP, including WordPress, Shopify, Next.js and static sites.</p></details>
+                <details><summary>What happens if I exceed my storage?</summary><p>We email you at 80% and 100%. Your files stay safe and you can upgrade in one click.</p></details>
+                <details><summary>Is there a refund?</summary><p>Every plan has a 30-day money-back guarantee, no questions asked.</p></details>
+            </div>
+        </section>
+
+        <section class="section" id="order-section-id" aria-labelledby="order-title">
+            <h2 class="section-title" id="order-title">Order your storage</h2>
+            <form class="contact-form" novalidate>
+                <div class="field"><label for="f-name">Full name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+                <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+                <div class="field"><label for="f-domain">Website domain</label><input id="f-domain" name="domain" type="text" placeholder="example.com" autocomplete="url" required></div>
+                <div class="field"><label for="f-plan">Plan</label>
+                    <select id="f-plan" name="plan" required><option value="Starter">Starter</option><option value="Pro" selected>Pro</option><option value="Business">Business</option></select></div>
+                <div class="field"><label for="f-billing">Billing</label>
+                    <select id="f-billing" name="billing" required><option value="monthly">Monthly</option><option value="yearly">Yearly (2 months free)</option></select></div>
+                <p class="order-summary" aria-live="polite"></p>
+                <p class="form-status caption" role="status" aria-live="polite"></p>
+                <button class="btn" type="submit">Place order</button>
+                <p class="caption">Demo form: no payment is taken and nothing is sent.</p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <button class="btn btn-small" id="to-top" type="button">To the top</button>
+        <ul class="footer-icons">
+            <li><a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><img src="icons/facebook.png" alt="" width="24" height="24"></a></li>
+            <li><a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><img src="icons/instagram.png" alt="" width="24" height="24"></a></li>
+            <li><a href="https://www.snapchat.com" target="_blank" rel="noopener noreferrer" aria-label="Snapchat"><img src="icons/snapchat.png" alt="" width="24" height="24"></a></li>
+            <li><a href="https://www.pinterest.com" target="_blank" rel="noopener noreferrer" aria-label="Pinterest"><img src="icons/pinterest.png" alt="" width="24" height="24"></a></li>
+            <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><img src="icons/twitter.png" alt="" width="24" height="24"></a></li>
+            <li><a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="icons/linkedin.png" alt="" width="24" height="24"></a></li>
+        </ul>
+        <p class="caption">&copy; 2026 Nimbus. Template by <a href="https://github.com/codebyero" target="_blank" rel="noopener noreferrer">Ero</a></p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
